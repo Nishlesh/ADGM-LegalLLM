@@ -1,0 +1,410 @@
+{
+  "analysis_metadata": {
+    "process": "Company Incorporation",
+    "process_confidence": 0.0,
+    "documents_uploaded": 1,
+    "required_documents": 16,
+    "processing_time_seconds": 100.191463,
+    "analysis_timestamp": "2025-08-13T19:58:05.679962"
+  },
+  "completeness_analysis": {
+    "missing_documents": [
+      "Register of Members and Directors",
+      "Auditors Report",
+      "Ultimate Beneficial Owner (UBO) Declaration Form",
+      "Lease Agreement or Office Space Registration",
+      "Director's Report",
+      "Articles of Association (AoA)",
+      "Board Resolution approving accounts",
+      "Hub71 Approval Letter (if applicable)",
+      "Incorporation Application Form",
+      "Audited Annual Accounts",
+      "Identification documents for Authorised Signatories and Directors",
+      "Source of Wealth Declaration",
+      "Change of Registered Address Notice",
+      "Memorandum of Association (MoA/MoU)",
+      "Shareholder Resolution (for Incorporation)"
+    ],
+    "present_documents": [
+      "Board Resolution (for Incorporation)"
+    ],
+    "extra_documents": [],
+    "completeness_percentage": 6.25,
+    "weighted_completeness": 6.666666666666667,
+    "missing_by_priority": {
+      "Critical": [
+        "Ultimate Beneficial Owner (UBO) Declaration Form",
+        "Articles of Association (AoA)",
+        "Incorporation Application Form",
+        "Memorandum of Association (MoA/MoU)"
+      ],
+      "Important": [
+        "Register of Members and Directors",
+        "Lease Agreement or Office Space Registration",
+        "Board Resolution approving accounts",
+        "Identification documents for Authorised Signatories and Directors",
+        "Shareholder Resolution (for Incorporation)"
+      ],
+      "Optional": [
+        "Auditors Report",
+        "Director's Report",
+        "Hub71 Approval Letter (if applicable)",
+        "Audited Annual Accounts",
+        "Source of Wealth Declaration",
+        "Change of Registered Address Notice"
+      ]
+    }
+  },
+  "compliance_summary": {
+    "total_issues": 23,
+    "average_compliance_score": 50.0,
+    "issues_by_severity": {
+      "high": 1,
+      "medium": 6,
+      "low": 16
+    },
+    "issues_by_category": {
+      "compliance": 19,
+      "corporate governance": 1,
+      "formatting": 3
+    }
+  },
+  "document_analysis": [
+    {
+      "Document": "1.docx",
+      "Type": "Board Resolution (for Incorporation)",
+      "Priority": "Important",
+      "Compliance Score": "50.0%",
+      "Total Issues": 23,
+      "High Priority": 1,
+      "Status": "❌ Issues Found"
+    }
+  ],
+  "detailed_issues": [
+    {
+      "section_index": 5,
+      "section_clause": "Unknown",
+      "section_text": "We, the undersigned, being the incorporating shareholders, resolve to incorporate a public company limited by shares in the Abu Dhabi Global Market un...",
+      "section_type": "content",
+      "red_flag": "No issues found",
+      "law_citation": "ADGM Companies Regulations 2020",
+      "suggestion": "Document appears compliant",
+      "severity": "Low",
+      "category": "compliance",
+      "confidence": "Medium",
+      "compliant_clause": "Refer to ADGM guidelines",
+      "analysis_method": "enhanced_parsing"
+    },
+    {
+      "section_index": 19,
+      "section_clause": "Unknown",
+      "section_text": "IT WAS FURTHER RESOVED, that {insert authorised persons name(s)} is/are, and each acting alone is, hereby authorized to do and perform any and all suc...",
+      "section_type": "content",
+      "red_flag": "No issues found",
+      "law_citation": "ADGM Companies Regulations 2020",
+      "suggestion": "Document appears compliant",
+      "severity": "Low",
+      "category": "compliance",
+      "confidence": "Medium",
+      "compliant_clause": "Refer to ADGM guidelines",
+      "analysis_method": "enhanced_parsing"
+    },
+    {
+      "section_index": 21,
+      "section_clause": "Unknown",
+      "section_text": "Table 1: SAMPLE & GUIDANCE | SAMPLE & GUIDANCE; Title: | Resolution of Multiple Individual Shareholders for incorporation of Public Company Limited by...",
+      "section_type": "content",
+      "red_flag": "No issues found",
+      "law_citation": "ADGM Companies Regulations 2020",
+      "suggestion": "Document appears compliant",
+      "severity": "Low",
+      "category": "compliance",
+      "confidence": "Medium",
+      "compliant_clause": "Refer to ADGM guidelines",
+      "analysis_method": "enhanced_parsing"
+    },
+    {
+      "section_index": 11,
+      "section_clause": "Unknown",
+      "section_text": "IT WAS RESOLVED that the Company adopts the Articles of Association for the purpose of incorporation of the Company in the Abu Dhabi Global Market.",
+      "section_type": "content",
+      "red_flag": "No issues found",
+      "law_citation": "ADGM Companies Regulations 2020",
+      "suggestion": "Document appears compliant",
+      "severity": "Low",
+      "category": "compliance",
+      "confidence": "Medium",
+      "compliant_clause": "Refer to ADGM guidelines",
+      "analysis_method": "enhanced_parsing"
+    },
+    {
+      "section_index": 13,
+      "section_clause": "Unknown",
+      "section_text": "IT WAS RESOLVED that the amount of the authorised share capital of the company shall be as follows: [xxxx] USD",
+      "section_type": "content",
+      "red_flag": "No issues found",
+      "law_citation": "ADGM Companies Regulations 2020",
+      "suggestion": "Document appears compliant",
+      "severity": "Low",
+      "category": "compliance",
+      "confidence": "Medium",
+      "compliant_clause": "Refer to ADGM guidelines",
+      "analysis_method": "enhanced_parsing"
+    },
+    {
+      "section_index": 26,
+      "section_clause": "Unknown",
+      "section_text": "Table 6: Shareholder’s Name | Share Class Name | Number of Issued Shares | Amount paid | Amount unpaid (if any)",
+      "section_type": "content",
+      "red_flag": "No issues found",
+      "law_citation": "ADGM Companies Regulations 2020",
+      "suggestion": "Document appears compliant",
+      "severity": "Low",
+      "category": "compliance",
+      "confidence": "Medium",
+      "compliant_clause": "Refer to ADGM guidelines",
+      "analysis_method": "enhanced_parsing"
+    },
+    {
+      "section_index": 0,
+      "section_clause": "Unknown",
+      "section_text": "RESOLUTION OF INCORPORATING SHAREHOLDERS",
+      "section_type": "content",
+      "red_flag": "No issues found",
+      "law_citation": "ADGM Companies Regulations 2020",
+      "suggestion": "Document appears compliant",
+      "severity": "Low",
+      "category": "compliance",
+      "confidence": "Medium",
+      "compliant_clause": "Refer to ADGM guidelines",
+      "analysis_method": "enhanced_parsing"
+    },
+    {
+      "section_index": 6,
+      "section_clause": "Unknown",
+      "section_text": "IT WAS RESOLVED, to appoint the officers of the company upon incorporation as follows.",
+      "section_type": "content",
+      "red_flag": "No issues found",
+      "law_citation": "ADGM Companies Regulations 2020",
+      "suggestion": "Document appears compliant",
+      "severity": "Low",
+      "category": "compliance",
+      "confidence": "Medium",
+      "compliant_clause": "Refer to ADGM guidelines",
+      "analysis_method": "enhanced_parsing"
+    },
+    {
+      "section_index": 7,
+      "section_clause": "Unknown",
+      "section_text": "Appointment of Authorised Signatory(ies)",
+      "section_type": "content",
+      "red_flag": "No issues found",
+      "law_citation": "ADGM Companies Regulations 2020",
+      "suggestion": "Document appears compliant",
+      "severity": "Low",
+      "category": "compliance",
+      "confidence": "Medium",
+      "compliant_clause": "Refer to ADGM guidelines",
+      "analysis_method": "enhanced_parsing"
+    },
+    {
+      "section_index": 15,
+      "section_clause": "Unknown",
+      "section_text": "IT WAS RESOLVED that the proposed issued share capital of the company shall be as follows:",
+      "section_type": "content",
+      "red_flag": "No issues found",
+      "law_citation": "ADGM Companies Regulations 2020",
+      "suggestion": "Document appears compliant",
+      "severity": "Low",
+      "category": "compliance",
+      "confidence": "Medium",
+      "compliant_clause": "Refer to ADGM guidelines",
+      "analysis_method": "enhanced_parsing"
+    },
+    {
+      "section_index": 17,
+      "section_clause": "Unknown",
+      "section_text": "The issued share capital shall be structured as follows.",
+      "section_type": "content",
+      "red_flag": "No issues found",
+      "law_citation": "ADGM Companies Regulations 2020",
+      "suggestion": "Document appears compliant",
+      "severity": "Low",
+      "category": "compliance",
+      "confidence": "Medium",
+      "compliant_clause": "Refer to ADGM guidelines",
+      "analysis_method": "enhanced_parsing"
+    },
+    {
+      "section_index": 18,
+      "section_clause": "Unknown",
+      "section_text": "Appointment of Signatory for Incorporation Purposes",
+      "section_type": "content",
+      "red_flag": "No issues found",
+      "law_citation": "ADGM Companies Regulations 2020",
+      "suggestion": "Document appears compliant",
+      "severity": "Low",
+      "category": "compliance",
+      "confidence": "Medium",
+      "compliant_clause": "Refer to ADGM guidelines",
+      "analysis_method": "enhanced_parsing"
+    },
+    {
+      "section_index": 20,
+      "section_clause": "Unknown",
+      "section_text": "Signature of Incorporating Shareholders",
+      "section_type": "content",
+      "red_flag": "No issues found",
+      "law_citation": "ADGM Companies Regulations 2020",
+      "suggestion": "Document appears compliant",
+      "severity": "Low",
+      "category": "compliance",
+      "confidence": "Medium",
+      "compliant_clause": "Refer to ADGM guidelines",
+      "analysis_method": "enhanced_parsing"
+    },
+    {
+      "section_index": 27,
+      "section_clause": "Unknown",
+      "section_text": "Table 7: Shareholder’s Name | Shareholder’s Signature | Date",
+      "section_type": "content",
+      "red_flag": "No issues found",
+      "law_citation": "ADGM Companies Regulations 2020",
+      "suggestion": "Document appears compliant",
+      "severity": "Low",
+      "category": "compliance",
+      "confidence": "Medium",
+      "compliant_clause": "Refer to ADGM guidelines",
+      "analysis_method": "enhanced_parsing"
+    },
+    {
+      "section_index": 2,
+      "section_clause": "Unknown",
+      "section_text": "[Insert proposed company name]",
+      "section_type": "content",
+      "red_flag": "No issues found",
+      "law_citation": "ADGM Companies Regulations 2020",
+      "suggestion": "Document appears compliant",
+      "severity": "Low",
+      "category": "compliance",
+      "confidence": "Medium",
+      "compliant_clause": "Refer to ADGM guidelines",
+      "analysis_method": "enhanced_parsing"
+    },
+    {
+      "section_index": 22,
+      "section_clause": "Unknown",
+      "section_text": "Table 2: Name | Signing Authority (Jointly/Severally)",
+      "section_type": "content",
+      "red_flag": "No issues found",
+      "law_citation": "ADGM Companies Regulations 2020",
+      "suggestion": "Document appears compliant",
+      "severity": "Low",
+      "category": "compliance",
+      "confidence": "Medium",
+      "compliant_clause": "Refer to ADGM guidelines",
+      "analysis_method": "enhanced_parsing"
+    },
+    {
+      "red_flag": "Insufficient detail for directors/subscribers. ADGM Companies Regulations require more comprehensive information than just 'Name' and 'Type'. Missing address, nationality, date of birth (for individuals), registered office (for body corporates), and business occupation.",
+      "law_citation": "ADGM Companies Regulations 2020, Schedule 1, Part 1, Section 1(1) (for directors) and Section 1(2) (for subscribers).",
+      "suggestion": "Add columns for full address, nationality, date of birth (for individuals), registered office (for body corporates), and business occupation for each director and subscriber.",
+      "severity": "High",
+      "category": "compliance",
+      "section_index": 23,
+      "section_clause": "Unknown",
+      "section_text": "Table 3: Name | Type (Individual/Body Corporate)",
+      "section_type": "content",
+      "confidence": "Medium",
+      "compliant_clause": "Refer to ADGM guidelines",
+      "analysis_method": "enhanced_parsing"
+    },
+    {
+      "red_flag": "Vague description of authorized persons and their specific powers/roles. The table only lists 'Name' and 'Capacity' without specifying the action or document they are authorized for, which can lead to ambiguity in delegated authority.",
+      "law_citation": "ADGM Companies Regulations 2020, Section 109 (Authority of directors to bind the company) and Section 110 (Delegation of directors' powers) imply the need for clear delegation.",
+      "suggestion": "Clarify the role of the individuals (e.g., 'Authorized Signatory for Bank Account', 'Authorized Person for Filing'). Specify the scope of their authority (e.g., 'to open bank accounts', 'to execute incorporation documents').",
+      "severity": "Medium",
+      "category": "corporate governance",
+      "section_index": 24,
+      "section_clause": "Unknown",
+      "section_text": "Table 4: Name | Capacity (Jointly/Severally)",
+      "section_type": "content",
+      "confidence": "Medium",
+      "compliant_clause": "Refer to ADGM guidelines",
+      "analysis_method": "enhanced_parsing"
+    },
+    {
+      "red_flag": "Ambiguity in 'Amount of Issued Shares'. It is unclear if this refers to the aggregate nominal value, the total consideration paid, or the total amount unpaid. ADGM regulations require clarity on paid-up and unpaid amounts.",
+      "law_citation": "ADGM Companies Regulations 2020, Section 35(2)(c) (Statement of capital) requires the amount paid up and unpaid on each share.",
+      "suggestion": "Replace 'Amount of Issued Shares' with 'Aggregate Nominal Value of Issued Shares' and add separate columns for 'Amount Paid Up (per share)' and 'Amount Unpaid (per share)' or 'Total Amount Paid Up' and 'Total Amount Unpaid' as applicable. Also, consider adding 'Currency' for the nominal value.",
+      "severity": "Medium",
+      "category": "compliance",
+      "section_index": 25,
+      "section_clause": "Unknown",
+      "section_text": "Table 5: Share Class Name | Nominal Value | Number of Issued Shares | Amount of Issued Shares",
+      "section_type": "content",
+      "confidence": "Medium",
+      "compliant_clause": "Refer to ADGM guidelines",
+      "analysis_method": "enhanced_parsing"
+    },
+    {
+      "red_flag": "Missing required sections: directors present, quorum, resolutions",
+      "law_citation": "ADGM Document Structure Requirements",
+      "suggestion": "Review document structure and ensure all required sections are present",
+      "severity": "Medium",
+      "category": "formatting",
+      "section_index": 0,
+      "section_type": "structure"
+    },
+    {
+      "red_flag": "Missing signature section",
+      "law_citation": "ADGM Document Structure Requirements",
+      "suggestion": "Review document structure and ensure all required sections are present",
+      "severity": "Medium",
+      "category": "formatting",
+      "section_index": 0,
+      "section_type": "structure"
+    },
+    {
+      "red_flag": "Resolution missing date",
+      "law_citation": "ADGM Document Structure Requirements",
+      "suggestion": "Review document structure and ensure all required sections are present",
+      "severity": "Medium",
+      "category": "formatting",
+      "section_index": 0,
+      "section_type": "structure"
+    },
+    {
+      "red_flag": "API error: Failed after 3 attempts: Invalid operation: The `response.text` quick accessor requires the response to contain a valid `Part`, but none were returned. The candidate's [finish_reason](https://ai.google.dev/api/generate-content#finishreason) is 2.",
+      "law_citation": "ADGM Legal Framework - General Requirements",
+      "suggestion": "Check API configuration and retry",
+      "severity": "Medium",
+      "category": "compliance",
+      "confidence": "Low",
+      "compliant_clause": "Retry analysis or contact support",
+      "error_type": "unknown",
+      "recoverable": true
+    }
+  ],
+  "recommendations": [
+    "Immediate action required: Prepare critical missing documents",
+    "Important documents missing: Plan to prepare within 2-3 business days"
+  ],
+  "next_steps": [
+    "Focus on preparing Articles of Association and Memorandum of Association first",
+    "Schedule board/shareholder meetings for required resolutions"
+  ],
+  "alternative_processes": [],
+  "combination_issues": [
+    "Board Resolution present but corresponding Shareholder Resolution missing"
+  ],
+  "process_validation": {
+    "valid": false,
+    "issues": [
+      "Insufficient documents: 1 provided, minimum 4 required",
+      "Missing mandatory combination: Articles of Association (AoA) and Memorandum of Association (MoA/MoU)"
+    ],
+    "warnings": [],
+    "recommendations": []
+  }
+}
